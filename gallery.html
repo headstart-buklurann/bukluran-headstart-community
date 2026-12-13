@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO: title and description show up in Google search results -->
+  <title>Gallery | Headstart Play and Daycare Center (Bukluran)</title>
+  <meta name="description" content="Photos of Headstart community activities and events." />
+  <meta name="theme-color" content="#C4553B" />
+
+  <!-- Social sharing preview -->
+  <meta property="og:title" content="Gallery | Headstart Play and Daycare Center (Bukluran)" />
+  <meta property="og:description" content="Photos of Headstart community activities and events." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Shared styles (relative path so it works on GitHub Pages) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVIGATION (same on every page) ============
+       The link for the current page has class="nav-link active".
+       When you copy this header into a new page, move "active" to that page's link. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-text">Headstart<small>Bukluran</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link active" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Gallery</p>
+        <h1>Moments from our community</h1>
+        <p class="lead">Placeholder images for now. Replace them with real photos from your activities and events.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- HOW TO REPLACE A PHOTO:
+             1. Put your photo in assets/images/ (e.g. event-1.jpg)
+             2. Change the src below to "assets/images/event-1.jpg"
+             3. Change the alt text to describe the photo
+             Add more photos by copying one <li>…</li> block. -->
+        <ul class="gallery">
+          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-1.svg" alt="Community activity photo 1 (placeholder)" loading="lazy" /></button></li>
+          <li class="gallery-item tall"><button type="button" class="gallery-btn"><img src="assets/images/gallery-2.svg" alt="Community activity photo 2 (placeholder)" loading="lazy" /></button></li>
+          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-3.svg" alt="Community activity photo 3 (placeholder)" loading="lazy" /></button></li>
+          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-4.svg" alt="Community activity photo 4 (placeholder)" loading="lazy" /></button></li>
+          <li class="gallery-item tall"><button type="button" class="gallery-btn"><img src="assets/images/gallery-5.svg" alt="Community activity photo 5 (placeholder)" loading="lazy" /></button></li>
+          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-6.svg" alt="Community activity photo 6 (placeholder)" loading="lazy" /></button></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p><strong>Headstart Play and Daycare Center (Bukluran)</strong><br />Learn, Laugh, Play, and Grow.</p>
+        <p class="footer-small">Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br /><a href="mailto:headstartbukluran@gmail.com">headstartbukluran@gmail.com</a></p>
+      </div>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="container">
+      <p class="footer-small footer-copy">&copy; <span id="year">2026</span> Headstart Community. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Image viewer (lightbox) used by the gallery -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
