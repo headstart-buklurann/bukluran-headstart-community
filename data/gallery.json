@@ -25,6 +25,11 @@
     {
       "image": "assets/images/gallery-6.svg",
       "caption": "Community activity photo 6 (placeholder)"
+    },
+    {
+      "position": "center",
+      "image": "assets/images/uploads/img20261217122851.jpg",
+      "caption": "haha"
     }
   ]
 }
