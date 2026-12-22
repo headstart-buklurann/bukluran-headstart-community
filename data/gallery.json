@@ -1,8 +1,9 @@
 {
   "photos": [
     {
-      "image": "assets/images/gallery-1.svg",
-      "caption": "Community activity photo 1 (placeholder)"
+      "image": "assets/images/uploads/received_1487340092809791.jpeg",
+      "caption": "Community activity photo 1 (placeholder)",
+      "position": "center"
     },
     {
       "image": "assets/images/gallery-2.svg",
