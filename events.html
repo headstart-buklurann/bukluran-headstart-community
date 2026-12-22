@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO: title and description show up in Google search results -->
+  <title>Events | Headstart Play and Daycare Center (Bukluran)</title>
+  <meta name="description" content="Upcoming and past Headstart community events in Bagong Silangan, Quezon City." />
+  <meta name="theme-color" content="#1546B8" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Social sharing preview -->
+  <meta property="og:title" content="Events | Headstart Play and Daycare Center (Bukluran)" />
+  <meta property="og:description" content="Upcoming and past Headstart community events in Bagong Silangan, Quezon City." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Shared styles (relative path so it works on GitHub Pages / Netlify) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVIGATION (same on every page) ============
+       The link for the current page has class="nav-link active".
+       When you copy this header into a new page, move "active" to that page's link. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
+        <img class="brand-logo" src="assets/images/logo.png" alt="" width="64" height="48" />
+        <span class="brand-text">Headstart<small>Bukluran</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="events.html" class="nav-link active" aria-current="page">Events</a></li>
+          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Events</p>
+        <h1>Community events</h1>
+        <p class="lead">Join us at our upcoming activities.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <h2>Upcoming events</h2>
+        <!-- These lists are filled in by js/events.js from data/events.json -->
+        <ul class="events-list" id="upcomingEvents" aria-live="polite">
+          <li class="events-empty">Loading events…</li>
+        </ul>
+
+        <h2 class="past-title">Past events</h2>
+        <ul class="events-list past-events" id="pastEvents">
+          <li class="events-empty">Loading events…</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Where to find us</h2>
+        </div>
+        <ul class="contact-list">
+          <li class="card">
+            <h3>Location</h3>
+            <p>Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City, Philippines</p>
+          </li>
+          <li class="card">
+            <h3>Facebook</h3>
+            <!-- TODO: replace with the real page link:
+                 <a href="https://www.facebook.com/YOUR-PAGE" target="_blank" rel="noopener noreferrer">Headstart on Facebook</a> -->
+            <p class="placeholder">[Facebook page link coming soon]</p>
+          </li>
+        </ul>
+        <p class="events-more"><a class="btn btn-primary" href="volunteer.html">Volunteer for an event</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p><strong>Headstart Play and Daycare Center (Bukluran)</strong><br />Learn, Laugh, Play, and Grow.</p>
+        <p class="footer-small">Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br /><a href="mailto:headstartbukluran@gmail.com">headstartbukluran@gmail.com</a></p>
+      </div>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="container">
+      <p class="footer-small footer-copy">&copy; <span id="year">2026</span> Headstart Community. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

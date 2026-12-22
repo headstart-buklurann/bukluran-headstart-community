@@ -6,12 +6,13 @@
 
   <!-- SEO: title and description show up in Google search results -->
   <title>Volunteer | Headstart Play and Daycare Center (Bukluran)</title>
-  <meta name="description" content="Become a Headstart volunteer. Fill out the registration form and join our community in Bagong Silangan, Quezon City." />
-  <meta name="theme-color" content="#C4553B" />
+  <meta name="description" content="Become a Headstart volunteer. Choose a task and sign up to join our community in Bagong Silangan, Quezon City." />
+  <meta name="theme-color" content="#1546B8" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
 
   <!-- Social sharing preview -->
   <meta property="og:title" content="Volunteer | Headstart Play and Daycare Center (Bukluran)" />
-  <meta property="og:description" content="Become a Headstart volunteer. Fill out the registration form and join our community in Bagong Silangan, Quezon City." />
+  <meta property="og:description" content="Become a Headstart volunteer. Choose a task and sign up to join our community in Bagong Silangan, Quezon City." />
   <meta property="og:type" content="website" />
 
   <!-- Fonts -->
@@ -19,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Shared styles (relative path so it works on GitHub Pages) -->
+  <!-- Shared styles (relative path so it works on GitHub Pages / Netlify) -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -32,7 +33,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
-        <span class="brand-mark" aria-hidden="true">H</span>
+        <img class="brand-logo" src="assets/images/logo.png" alt="" width="64" height="48" />
         <span class="brand-text">Headstart<small>Bukluran</small></span>
       </a>
 
@@ -44,6 +45,7 @@
         <ul>
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
           <li><a href="volunteer.html" class="nav-link active" aria-current="page">Volunteer</a></li>
           <li><a href="gallery.html" class="nav-link">Gallery</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
@@ -61,35 +63,69 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-soft">
       <div class="container">
-        <div class="volunteer-grid">
-          <div class="volunteer-copy reveal">
-            <h2>Volunteer with us</h2>
-            <p>
-              Whether you can read stories, help with activities, or lend a hand
-              at events, there is a place for you here.
-            </p>
-            <p>Fill out the short registration form and we will be in touch.</p>
-            <!-- Opens the original Google Form in a new tab -->
-            <a class="btn btn-primary"
-               href="https://docs.google.com/forms/d/e/1FAIpQLSc0eUtF-bBPZ0Grc7hfJeWV4jszmByNcz9gQvu_AE6AGT8u6g/viewform"
-               target="_blank" rel="noopener noreferrer">
-              Open the Volunteer Form
-            </a>
+        <div class="section-head">
+          <h2>Volunteer tasks</h2>
+          <p class="muted">Pick the role that fits you best.</p>
+        </div>
+        <ul class="tasks">
+          <li class="card reveal">
+            <h3>Technical Team</h3>
+            <p>Set up and check the sound system, microphone, projector, and other equipment before and during the event.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Speaker</h3>
+            <p>Has experience as a class reporter, program host, event speaker, and school activity presenter, with confidence in speaking and explaining topics clearly.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Marshals/Ushers</h3>
+            <p>Guide participants, assist with seating, manage the flow of people, and help maintain order during the event.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="signup">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Sign up to volunteer</h2>
+          <p class="muted">Fill up the form if you want to volunteer and check the Events page for other information.</p>
+        </div>
+
+        <!-- Sent to a Google Sheet by js/volunteer.js -->
+        <form id="volunteerForm" class="form-card reveal">
+          <div class="form-group">
+            <label for="volunteerName">Your name</label>
+            <input type="text" id="volunteerName" name="name" placeholder="Enter your full name" autocomplete="name" required />
           </div>
 
-          <div class="form-frame reveal">
-            <!-- Same Google Form, embedded. "?embedded=true" makes it fit inside a page.
-                 Responses still go to your existing Google Form. -->
-            <iframe
-              src="https://docs.google.com/forms/d/e/1FAIpQLSc0eUtF-bBPZ0Grc7hfJeWV4jszmByNcz9gQvu_AE6AGT8u6g/viewform?embedded=true"
-              title="Headstart volunteer registration form"
-              loading="lazy">
-              Loading…
-            </iframe>
+          <fieldset class="form-group">
+            <legend>Choose your task</legend>
+            <div class="task-options">
+              <label class="task-pill">
+                <input type="radio" name="task" value="Speaker" required />
+                <span>Speaker</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Technical Team" />
+                <span>Technical Team</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Marshals/Ushers" />
+                <span>Marshals/Ushers</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="volunteerExperience">Comment / share your experiences</label>
+            <textarea id="volunteerExperience" name="experience" rows="4" placeholder="Share any relevant experience..."></textarea>
           </div>
-        </div>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
@@ -104,6 +140,7 @@
       <ul class="footer-links" aria-label="Footer navigation">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
         <li><a href="volunteer.html">Volunteer</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -115,5 +152,6 @@
   </footer>
 
   <script src="js/script.js"></script>
+  <script src="js/volunteer.js"></script>
 </body>
 </html>

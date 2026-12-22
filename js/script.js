@@ -1,6 +1,18 @@
 // Headstart Community Website - script.js
 // Shared by every page. Each feature checks that its element exists first,
 // so the same file works on all five pages.
+
+// Netlify Identity sends invite / password-reset links to the site's home page.
+// If the link contains a token, send the admin to the admin page instead.
+(function () {
+  var hash = window.location.hash || "";
+  if (hash.indexOf("invite_token=") !== -1 ||
+      hash.indexOf("confirmation_token=") !== -1 ||
+      hash.indexOf("recovery_token=") !== -1) {
+    window.location.replace("admin/" + hash);
+  }
+})();
+
 document.addEventListener("DOMContentLoaded", function () {
 
   // 1. MOBILE MENU ---------------------------------------
