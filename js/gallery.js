@@ -28,6 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
         img.src = p.image;               // set as a property, never as HTML
         img.alt = p.caption || "Headstart community photo";
         img.loading = "lazy";
+        img.style.objectPosition = p.position || "center";   // chosen in the admin
         btn.appendChild(img);
         li.appendChild(btn);
         list.appendChild(li);

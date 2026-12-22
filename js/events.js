@@ -39,6 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
       img.src = ev.image.replace(/^\/+/, "");   // keep the path relative for GitHub Pages
       img.alt = ev.title;
       img.loading = "lazy";
+      img.style.objectPosition = ev.position;   // chosen in the admin
       info.appendChild(img);
     }
 
@@ -76,7 +77,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!e.title || !date) { return; }       // skip incomplete entries
         events.push({
           title: e.title, date: date,
-          location: e.location || "", image: e.image || "",
+          location: e.location || "", image: e.image || "", position: e.position || "center",
           description: e.description || ""
         });
       });
