@@ -193,8 +193,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   gap: 1rem;
 }
 .gallery-item { border-radius: var(--radius-sm); overflow: hidden; }
-.gallery-item.tall { grid-row: span 2; }
-.gallery-item:last-child { grid-column: span 2; }  /* wide last photo keeps the 3-column grid gap-free */
 .gallery-btn { width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; display: block; }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
 .gallery-item:hover img { transform: scale(1.06); }
@@ -340,7 +338,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   .hero-media { order: -1; }
   .teasers, .tasks { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
-  .gallery-item.tall, .gallery-item:last-child { grid-row: auto; grid-column: auto; }  /* simple equal grid */
 }
 
 /* RESPONSIVE: mobile ------------------------------------- */

@@ -63,3 +63,7 @@ The colors come from the Headstart logo: **blue and white** are the main theme, 
 
 - **GitHub Pages:** upload everything inside this folder to the repo, then **Settings > Pages > Deploy from a branch > main / (root)**. All paths are relative. The admin page will not log in there (see above).
 - **Netlify:** needed if you want the working admin page.
+
+
+## Gallery photos
+Staff can add/remove gallery photos at `/admin` > Website Content > Gallery Photos. Photos are stored in `data/gallery.json` and uploaded to `assets/images/uploads/`.

@@ -43,14 +43,15 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   if (lightbox) {
-    document.querySelectorAll(".gallery-btn").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var img = btn.querySelector("img");
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.hidden = false;
-        document.body.style.overflow = "hidden";
-      });
+    // One listener on the whole gallery, so photos added later by js/gallery.js also open
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".gallery-btn") : null;
+      if (!btn) { return; }
+      var img = btn.querySelector("img");
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
     });
     document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
     lightbox.addEventListener("click", function (e) {

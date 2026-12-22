@@ -29,3 +29,15 @@ collections:
               - { label: "Location", name: "location", widget: "string", default: "Headstart Play and Daycare Center, Brgy. Bagong Silangan, Quezon City" }
               - { label: "Event Photo", name: "image", widget: "image", required: false }
               - { label: "Event Details", name: "description", widget: "text" }
+      - name: "gallery"
+        label: "Gallery Photos"
+        file: "data/gallery.json"
+        fields:
+          - name: "photos"
+            label: "Photos"
+            label_singular: "Photo"
+            widget: "list"
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Caption (describes the photo)", name: "caption", widget: "string" }

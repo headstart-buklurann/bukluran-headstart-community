@@ -59,25 +59,14 @@
       <div class="container narrow">
         <p class="eyebrow">Gallery</p>
         <h1>Moments from our community</h1>
-        <p class="lead">Placeholder images for now. Replace them with real photos from your activities and events.</p>
+        <p class="lead">Snapshots from our activities and events.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <!-- HOW TO REPLACE A PHOTO:
-             1. Put your photo in assets/images/ (e.g. event-1.jpg)
-             2. Change the src below to "assets/images/event-1.jpg"
-             3. Change the alt text to describe the photo
-             Add more photos by copying one <li>…</li> block. -->
-        <ul class="gallery">
-          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-1.svg" alt="Community activity photo 1 (placeholder)" loading="lazy" /></button></li>
-          <li class="gallery-item tall"><button type="button" class="gallery-btn"><img src="assets/images/gallery-2.svg" alt="Community activity photo 2 (placeholder)" loading="lazy" /></button></li>
-          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-3.svg" alt="Community activity photo 3 (placeholder)" loading="lazy" /></button></li>
-          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-4.svg" alt="Community activity photo 4 (placeholder)" loading="lazy" /></button></li>
-          <li class="gallery-item tall"><button type="button" class="gallery-btn"><img src="assets/images/gallery-5.svg" alt="Community activity photo 5 (placeholder)" loading="lazy" /></button></li>
-          <li class="gallery-item"><button type="button" class="gallery-btn"><img src="assets/images/gallery-6.svg" alt="Community activity photo 6 (placeholder)" loading="lazy" /></button></li>
-        </ul>
+        <!-- Photos come from data/gallery.json, which staff edit at /admin (no code needed). -->
+        <ul class="gallery" id="galleryList"><li class="empty-note">Loading photos...</li></ul>
       </div>
     </section>
   </main>
@@ -110,5 +99,6 @@
   </div>
 
   <script src="js/script.js"></script>
+  <script src="js/gallery.js"></script>
 </body>
 </html>
