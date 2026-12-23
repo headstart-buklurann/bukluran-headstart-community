@@ -1,0 +1,45 @@
+{
+  "photos": [
+    {
+      "image": "assets/images/uploads/received_1487340092809791.jpeg",
+      "caption": "Community activity photo 1 (placeholder)",
+      "position": "center"
+    },
+    {
+      "image": "assets/images/uploads/img20261220164807.jpg",
+      "caption": "Community activity photo 2 (placeholder)",
+      "position": "center"
+    },
+    {
+      "image": "assets/images/gallery-3.svg",
+      "caption": "Community activity photo 3 (placeholder)"
+    },
+    {
+      "image": "assets/images/gallery-4.svg",
+      "caption": "Community activity photo 4 (placeholder)"
+    },
+    {
+      "image": "assets/images/gallery-5.svg",
+      "caption": "Community activity photo 5 (placeholder)"
+    },
+    {
+      "image": "assets/images/gallery-6.svg",
+      "caption": "Community activity photo 6 (placeholder)"
+    },
+    {
+      "position": "center",
+      "image": "assets/images/uploads/img20261217122851.jpg",
+      "caption": "haha"
+    },
+    {
+      "position": "center",
+      "image": "assets/images/uploads/img20261220164807.jpg",
+      "caption": "hmm"
+    },
+    {
+      "position": "center",
+      "image": "assets/images/uploads/img20261220164807.jpg",
+      "caption": "hmm"
+    }
+  ]
+}

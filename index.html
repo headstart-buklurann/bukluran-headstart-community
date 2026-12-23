@@ -1,142 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- SEO: title and description show up in Google search results -->
-  <title>Headstart Play and Daycare Center (Bukluran) | Learn, Laugh, Play, and Grow</title>
-  <meta name="description" content="Headstart Play and Daycare Center in Bagong Silangan, Quezon City is a friendly community where young children learn, play, and grow." />
-  <meta name="theme-color" content="#1546B8" />
-  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-
-  <!-- Social sharing preview -->
-  <meta property="og:title" content="Headstart Play and Daycare Center (Bukluran) | Learn, Laugh, Play, and Grow" />
-  <meta property="og:description" content="Headstart Play and Daycare Center in Bagong Silangan, Quezon City is a friendly community where young children learn, play, and grow." />
-  <meta property="og:type" content="website" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Shared styles (relative path so it works on GitHub Pages / Netlify) -->
-  <link rel="stylesheet" href="css/style.css" />
-</head>
-<body>
-
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <!-- ============ NAVIGATION (same on every page) ============
-       The link for the current page has class="nav-link active".
-       When you copy this header into a new page, move "active" to that page's link. -->
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
-        <img class="brand-logo" src="assets/images/logo.png" alt="" width="64" height="48" />
-        <span class="brand-text">Headstart<small>Bukluran</small></span>
-      </a>
-
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="events.html" class="nav-link">Events</a></li>
-          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
-          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-text reveal">
-          <p class="eyebrow">Bagong Silangan, Quezon City</p>
-          <h1>Headstart Play and Daycare Center</h1>
-          <p class="tagline">Learn, Laugh, Play, and Grow.</p>
-          <p class="lead">
-            Welcome to Bukluran, a caring community where young children
-            discover, play, and make friends, and where neighbors come
-            together to give them the best possible start.
-          </p>
-          <div class="btn-row">
-            <a href="volunteer.html" class="btn btn-primary">Become a Volunteer</a>
-            <a href="about.html" class="btn btn-ghost">Learn more</a>
-          </div>
-        </div>
-
-        <figure class="hero-media reveal">
-          <img src="assets/images/campus-yard.jpg" alt="The courtyard and covered walkway at Headstart Play and Daycare Center" width="1400" height="1050" />
-        </figure>
-      </div>
-    </section>
-
-    <!-- Short previews that lead to the other pages -->
-    <section class="section section-soft">
-      <div class="container">
-        <ul class="teasers">
-          <li class="card reveal">
-            <h2>About Headstart</h2>
-            <p>A safe and fun place for young children to learn, play, and grow.</p>
-            <a class="text-link" href="about.html">Read our story &rarr;</a>
-          </li>
-          <li class="card reveal">
-            <h2>Volunteer</h2>
-            <p>Share your time and kindness with the children and families of Bukluran.</p>
-            <a class="text-link" href="volunteer.html">Join the community &rarr;</a>
-          </li>
-          <li class="card reveal">
-            <h2>Gallery</h2>
-            <p>See moments from our activities and events.</p>
-            <a class="text-link" href="gallery.html">View photos &rarr;</a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Next events (loaded from data/events.json by js/events.js) -->
-    <section class="section">
-      <div class="container narrow">
-        <p class="eyebrow">Events</p>
-        <h2>Coming up</h2>
-        <ul class="events-list" id="eventsPreview" aria-live="polite">
-          <li class="events-empty">Loading events…</li>
-        </ul>
-        <p class="events-more"><a class="text-link" href="events.html">See all events &rarr;</a></p>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER (same on every page) ============ -->
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <div>
-        <p><strong>Headstart Play and Daycare Center (Bukluran)</strong><br />Learn, Laugh, Play, and Grow.</p>
-        <p class="footer-small">Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br /><a href="mailto:headstartbukluran@gmail.com">headstartbukluran@gmail.com</a></p>
-      </div>
-      <ul class="footer-links" aria-label="Footer navigation">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="volunteer.html">Volunteer</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="container">
-      <p class="footer-small footer-copy">&copy; <span id="year">2026</span> Headstart Community. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="js/script.js"></script>
-  <script src="js/events.js"></script>
-</body>
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Headstart Content Manager</title>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+    <script>
+      // After logging in, reload this admin page
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "./";
+            });
+          }
+        });
+      }
+    </script>
+  </body>
 </html>

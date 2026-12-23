@@ -1,0 +1,45 @@
+# Decap CMS settings for the Headstart admin page (/admin/).
+# Logging in works through Netlify Identity + Git Gateway, so the site must be
+# hosted on Netlify for /admin to save changes. See README.md.
+
+local_backend: true        # lets you test /admin on your laptop (see README)
+
+backend:
+  name: git-gateway
+  branch: main             # change to "master" if your GitHub repo uses master
+
+media_folder: "assets/images/uploads"
+public_folder: "assets/images/uploads"
+
+collections:
+  - name: "site_content"
+    label: "Website Content"
+    files:
+      - name: "events"
+        label: "Events List"
+        file: "data/events.json"
+        fields:
+          - name: "events"
+            label: "Upcoming & Past Events"
+            label_singular: "Event"
+            widget: "list"
+            fields:
+              - { label: "Event Title", name: "title", widget: "string" }
+              - { label: "Event Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Location", name: "location", widget: "string", default: "Headstart Play and Daycare Center, Brgy. Bagong Silangan, Quezon City" }
+              - { label: "Event Photo", name: "image", widget: "image", required: false }
+              - { label: "Photo focus (which part to show)", name: "position", widget: "select", required: false, default: "center", options: [{label: "Center", value: "center"}, {label: "Top (faces / heads)", value: "top"}, {label: "Bottom", value: "bottom"}, {label: "Left", value: "left"}, {label: "Right", value: "right"}] }
+              - { label: "Event Details", name: "description", widget: "text" }
+      - name: "gallery"
+        label: "Gallery Photos"
+        file: "data/gallery.json"
+        fields:
+          - name: "photos"
+            label: "Photos"
+            label_singular: "Photo"
+            widget: "list"
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Photo focus (which part to show)", name: "position", widget: "select", required: false, default: "center", options: [{label: "Center", value: "center"}, {label: "Top (faces / heads)", value: "top"}, {label: "Bottom", value: "bottom"}, {label: "Left", value: "left"}, {label: "Right", value: "right"}] }
+              - { label: "Caption (describes the photo)", name: "caption", widget: "string" }
