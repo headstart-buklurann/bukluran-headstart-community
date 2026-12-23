@@ -361,3 +361,57 @@ ul { list-style: none; margin: 0; padding: 0; }
   .event-card { flex-direction: column; }
   .event-date { flex-basis: auto; align-self: flex-start; padding: 0.5rem 1rem; }
 }
+
+/* 13. MINIMAL + INTERACTIVE THEME (delete to undo) --------- */
+:root { --bg:#fff; --bg-soft:#F6F7FB; --shadow:none; --sun:#FFC845;
+  --font-head:"Fredoka","Nunito",system-ui,sans-serif; }
+h1,h2,h3 { font-weight:600; letter-spacing:-.01em; }
+.eyebrow { text-transform:none; letter-spacing:0; }
+.site-header { border:0; }
+.nav-link { border-radius:0; padding:.4rem .2rem; margin:0 .7rem;
+  background:linear-gradient(var(--red),var(--red)) left bottom/0 2px no-repeat; transition:background-size .25s; }
+.nav-link:hover, .nav-link.active { background-color:transparent; color:var(--ink); background-size:100% 2px; }
+
+.hero { width:min(1240px,100% - 1.5rem); margin-inline:auto; border-radius:28px; min-height:82vh;
+  display:grid; align-items:end; padding:3rem 0;
+  background:linear-gradient(rgba(11,33,88,.15),rgba(11,33,88,.92)),url("../assets/images/campus-yard.jpg") center/cover; }
+.hero-grid { width:calc(100% - 3rem); grid-template-columns:1fr; }
+.hero-media { display:none; }
+.hero h1 { color:#fff; max-width:14ch; font-size:clamp(2.6rem,6vw,5rem); line-height:1.02; }
+.hero .eyebrow, .hero .lead, .word-line { color:#fff; }
+.hero .lead { display:none; }
+.words { display:flex; flex-wrap:wrap; gap:.5rem; margin:1rem 0 .6rem; }
+.words button { font:600 1.1rem var(--font-head); padding:.5rem 1.4rem; border-radius:99px; cursor:pointer;
+  color:#fff; background:transparent; border:1.5px solid rgba(255,255,255,.6); transition:.2s; }
+.words button:hover { transform:translateY(-3px); }
+.words button[aria-pressed="true"] { background:var(--sun); border-color:var(--sun); color:var(--ink); }
+.word-line { min-height:1.7em; }
+.hero .btn-ghost { color:#fff; border-color:transparent; text-decoration:underline; }
+
+.section-soft { background:#fff; }
+.teasers { display:flex; gap:.75rem; }
+.teasers .card { flex:1; min-height:440px; display:flex; flex-direction:column; justify-content:flex-end;
+  border:0; border-radius:24px; color:#fff; transition:flex .45s ease; }
+.teasers .card:hover, .teasers .card:focus-within { flex:2; transform:none; }
+.teasers .card:nth-child(1) { background:linear-gradient(transparent 40%,rgba(11,33,88,.93)),url("../assets/images/blue-gate.jpg") center/cover; }
+.teasers .card:nth-child(2) { background:linear-gradient(transparent 40%,rgba(11,33,88,.93)),url("../assets/images/card-volunteer.jpg") center/cover; }
+.teasers .card:nth-child(3) { background:linear-gradient(transparent 40%,rgba(11,33,88,.93)),url("../assets/images/campus-yard.jpg") center/cover; }
+.teasers .card :is(h2,p,a) { color:#fff; }
+
+.page-hero { background:#fff; border:0; }
+.page-hero h1 { color:var(--ink); font-size:clamp(2.6rem,7vw,4.5rem); }
+.page-hero .eyebrow { color:var(--red); }
+.page-hero .lead { color:var(--muted); }
+.card, .event-card, .form-card { border:0; border-radius:24px; background:var(--bg-soft); }
+.tasks .card, .pillars .card, .contact-list .card { border:0; background:var(--bg-soft); transition:.25s; }
+.tasks .card:hover, .pillars .card:hover, .contact-list .card:hover { background:var(--ink); color:#fff; }
+:is(.tasks,.pillars,.contact-list) .card:hover :is(h3,p,a) { color:#fff; }
+.pillar-icon { display:none; }
+.gallery-item, .about-split img { border-radius:24px; }
+
+@media (max-width:900px) {
+  .teasers { flex-direction:column; }
+  .teasers .card { min-height:300px; }
+}
+@media (max-width:720px) { .nav-link { margin:0; } }
+.nav-link:hover, .nav-link.active { background-image:linear-gradient(var(--red),var(--red)); background-position:left bottom; background-repeat:no-repeat; }
