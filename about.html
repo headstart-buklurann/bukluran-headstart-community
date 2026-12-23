@@ -1,35 +1,129 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- SEO: title and description show up in Google search results -->
   <title>About Us | Headstart Play and Daycare Center (Bukluran)</title>
   <meta name="description" content="Learn what Headstart Play and Daycare Center is and how it supports children and parents in Bagong Silangan, Quezon City." />
   <meta name="theme-color" content="#1546B8" />
   <link rel="icon" type="image/png" href="assets/images/favicon.png" />
 
-  <!-- Social sharing preview -->
   <meta property="og:title" content="About Us | Headstart Play and Daycare Center (Bukluran)" />
   <meta property="og:description" content="Learn what Headstart Play and Daycare Center is and how it supports children and parents in Bagong Silangan, Quezon City." />
   <meta property="og:type" content="website" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Shared styles (relative path so it works on GitHub Pages / Netlify) -->
   <link rel="stylesheet" href="css/style.css" />
+
+  <!-- ADDITIONAL DESIGN -->
+  <style>
+    /* ABOUT HERO BACKGROUND */
+    .page-hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(21, 70, 184, 0.82),
+          rgba(21, 70, 184, 0.48)
+        ),
+        url("assets/images/blue-gate.jpg") center / cover no-repeat;
+      color: white;
+    }
+
+    .page-hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .page-hero h1,
+    .page-hero .eyebrow,
+    .page-hero .lead {
+      color: white;
+    }
+
+    /* DECORATIVE SHAPES */
+    .page-hero::before,
+    .page-hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .page-hero::before {
+      width: 150px;
+      height: 150px;
+      background: rgba(255,255,255,0.15);
+      right: 10%;
+      top: 10%;
+    }
+
+    .page-hero::after {
+      width: 65px;
+      height: 65px;
+      background: rgba(184,228,208,0.6);
+      right: 25%;
+      bottom: 10%;
+    }
+
+    /* ABOUT IMAGE */
+    .about-split figure {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .about-split figure img {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+    }
+
+    /* LEARN, PLAY, GROW CARDS */
+    .pillars .card {
+      border-radius: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pillars .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(21,70,184,0.10);
+    }
+
+    .pillar-icon {
+      font-size: 32px;
+    }
+
+    /* CTA */
+    .cta-band {
+      border-radius: 20px;
+      padding: 35px 25px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      .page-hero::before {
+        right: -45px;
+      }
+
+      .page-hero::after {
+        right: 12%;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- ============ NAVIGATION (same on every page) ============
-       The link for the current page has class="nav-link active".
-       When you copy this header into a new page, move "active" to that page's link. -->
+  <!-- NAVIGATION -->
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
@@ -55,50 +149,64 @@
   </header>
 
   <main id="main">
+
+    <!-- ABOUT HERO -->
     <section class="page-hero">
       <div class="container narrow">
         <p class="eyebrow">About us</p>
         <h1>What is Headstart?</h1>
-        <p class="lead">Get to know the community behind Headstart Play and Daycare Center.</p>
+        <p class="lead">
+          Get to know the community behind Headstart Play and Daycare Center.
+        </p>
       </div>
     </section>
 
+    <!-- ABOUT CONTENT -->
     <section class="section">
       <div class="container">
+
         <div class="about-split">
           <p class="about-text">
             Headstart Play and Daycare Center is a friendly and welcoming community
-              that provides a safe and fun place for young children to learn, play, and
-              grow. It supports children through simple learning activities, creative
-              play, and social interaction with other kids. The center also helps
-              parents by providing a caring environment where children can develop
-              their basic skills, confidence, and good habits.
+            that provides a safe and fun place for young children to learn, play, and
+            grow. It supports children through simple learning activities, creative
+            play, and social interaction with other kids. The center also helps
+            parents by providing a caring environment where children can develop
+            their basic skills, confidence, and good habits.
           </p>
+
           <figure class="reveal">
-            <img src="assets/images/blue-gate.jpg" alt="The blue gate at the entrance of the Headstart center" loading="lazy" />
+            <img src="assets/images/blue-gate.jpg"
+              alt="The blue gate at the entrance of the Headstart center"
+              loading="lazy" />
           </figure>
         </div>
 
         <ul class="pillars">
+
           <li class="card reveal">
             <span class="pillar-icon" aria-hidden="true">📚</span>
             <h3>Learn</h3>
             <p>Simple learning activities that build basic skills.</p>
           </li>
+
           <li class="card reveal">
             <span class="pillar-icon" aria-hidden="true">🎨</span>
             <h3>Play</h3>
             <p>Creative play and time with other kids.</p>
           </li>
+
           <li class="card reveal">
             <span class="pillar-icon" aria-hidden="true">🌱</span>
             <h3>Grow</h3>
             <p>Confidence and good habits for every child.</p>
           </li>
+
         </ul>
       </div>
     </section>
 
+    <!-- CALL TO ACTION -->
     <section class="section section-soft">
       <div class="container narrow cta-band">
         <h2>Want to be part of it?</h2>
@@ -106,15 +214,26 @@
         <a class="btn btn-primary" href="volunteer.html">Become a Volunteer</a>
       </div>
     </section>
+
   </main>
 
-  <!-- ============ FOOTER (same on every page) ============ -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-wrap">
       <div>
-        <p><strong>Headstart Play and Daycare Center (Bukluran)</strong><br />Learn, Laugh, Play, and Grow.</p>
-        <p class="footer-small">Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br /><a href="mailto:headstartbukluran@gmail.com">headstartbukluran@gmail.com</a></p>
+        <p>
+          <strong>Headstart Play and Daycare Center (Bukluran)</strong><br />
+          Learn, Laugh, Play, and Grow.
+        </p>
+
+        <p class="footer-small">
+          Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br />
+          <a href="mailto:headstartbukluran@gmail.com">
+            headstartbukluran@gmail.com
+          </a>
+        </p>
       </div>
+
       <ul class="footer-links" aria-label="Footer navigation">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -124,11 +243,15 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
+
     <div class="container">
-      <p class="footer-small footer-copy">&copy; <span id="year">2026</span> Headstart Community. All rights reserved.</p>
+      <p class="footer-small footer-copy">
+        &copy; <span id="year">2026</span> Headstart Community. All rights reserved.
+      </p>
     </div>
   </footer>
 
   <script src="js/script.js"></script>
+
 </body>
 </html>
